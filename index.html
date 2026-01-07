@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAB5</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f4f4f4;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        h2 {
+            color: #0066cc;
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        code {
+            background: #ddd;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        ol {
+            margin: 20px 0;
+        }
+
+        div {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Programowanie Obiektowe LAB5</h1>
+
+    <p>Aby zobaczyć działanie kodu:</p>
+    <ol>
+        <li>Naciśnij klawisz <code>F12</code></li>
+        <li>Przejdź do zakładki <b>Console</b></li>
+        <li>Wpisz tam jedną z instrukcji podanych poniżej.</li>
+        <li>Wynik pojawi się od razu w konsoli.</li>
+    </ol>
+
+    <div>
+        <h2>1. Samochody</h2>
+        <p>Tworzenie aut, metody zmiany cen, tablica aut.</p>
+        <p>Przykład:</p>
+        <div>
+            <code>let a1 = new Auto(2024, 100000, 9000);</code><br>
+            <code>let a2 = new Auto(2024, 100000, 20000);</code><br>
+            <code>dopiszDoTablicy(a1);</code><br>
+            <code>dopiszDoTablicy(a2);</code><br>
+            <code>zwiekszRok();</code><br>
+            <code>console.log(tablica);</code>
+        </div>
+        <p>Pełne testowanie wszystkich metod obiektu Auto:</p>
+        <p>Przykład:</p>
+        <div>
+            <code>let a1 = new Auto(2024, 120000, 50000);</code><br>
+            <code>console.log(a1);</code><br><br>
+            <code>a1.zwiekszCeneWyjsciowa();</code><br>
+            <code>console.log(a1);  // +1000 do ceny</code><br><br>
+            <code>a1.obnizZaWiek();</code><br>
+            <code>console.log(a1);  // obniżka za wiek auta</code><br><br>
+            <code>a1.obnizZaPrzebieg();</code><br>
+            <code>console.log(a1);  // obniżka za przebieg</code><br><br>
+            <code>a1.dodajPrzebiegIRok(80000, 2025);</code><br>
+            <code>console.log(a1);  // nowy przebieg i rok + automatyczne przeliczenie ceny</code>
+        </div>
+
+        <p>Tablica i dopisywanie:</p>
+        <p>Przykład:</p>
+
+        <div>
+            <code>tablica = [];  // wyczyść tablicę</code><br><br>
+            <code>let b1 = new Auto(2023, 50000, 12000);</code><br>
+            <code>let b2 = new Auto(2024, 180000, 30000);</code><br>
+            <code>let b3 = new Auto(2022, 0, 8000);</code><br><br>
+            <code>dopiszDoTablicy(b1);</code><br>
+            <code>dopiszDoTablicy(b2);</code><br>
+            <code>dopiszDoTablicy(b3);</code><br><br>
+            <code>console.log(tablica);  // tylko auta z ceną > 10000</code><br><br>
+            <code>zwiekszRok();</code><br>
+            <code>console.log(tablica);  // rok +1 u wszystkich w tablicy</code>
+        </div>
+    </div>
+
+    <div>
+        <h2>2. Studenci i oceny</h2>
+        <p>Klasa Student z getterem i setterem dla ocen.</p>
+        <p>Przykład:</p>
+        <div>
+            <code>let s = new Student("Jan", "Kowalski");</code><br>
+            <code>console.log(s.hello());</code><br><br>
+            <code>let o1 = new Ocena("WPR", 4);</code><br>
+            <code>let o2 = new Ocena("TIN", 3);</code><br>
+            <code>let o3 = new Ocena("POJ", 2);</code><br><br>
+            <code>s.oceny = o1;</code><br>
+            <code>s.oceny = o2;</code><br>
+            <code>s.oceny = o3;</code><br><br>
+            <code>console.log(s.hello());</code><br>
+            <code>console.log(s.oceny);</code>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
